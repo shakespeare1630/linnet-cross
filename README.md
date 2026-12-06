@@ -1,7 +1,7 @@
 # Three.js reconstruction from a photo
 
-First drafts come from one model and full rewrites from the newest supported model in the early rounds; later rounds patch
-the module only where the renders still differ from the photo, and the result is tilted to match it.
+Two first drafts are written by the newest supported model and the one whose renders match the photo better is kept;
+gated rounds then refine it within the cost limit, and the result is tilted to match the photo.
 When the photo shows a low object from above, the chosen module is pitched toward the camera before it is handed back
 (renders only, no model calls; `miner404/tilt.py`).
 
